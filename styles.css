@@ -821,7 +821,6 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .plan-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 28px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
 .plan-price b { font-size: 44px; font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
 .plan-price span { font-size: 14px; color: var(--muted); }
-.plan-price-ask b { font-size: 26px; letter-spacing: -0.02em; line-height: 1.2; }
 .plan ul { display: grid; gap: 14px; margin: 28px 0 40px; }
 .plan li { display: flex; align-items: flex-start; gap: 12px; font-size: 16px; }
 .plan li svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--blue); }
