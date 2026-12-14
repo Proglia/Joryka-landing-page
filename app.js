@@ -2,18 +2,16 @@
 
 // Launch blockers (PRD §30): fill these before the page goes public.
 const CONFIG = {
-  // Login: your local Joryka app when the page runs on localhost, otherwise the dev app.
-  // For launch, replace the dev URL with the production app URL.
+  // Login: your local Joryka app when the page runs on localhost, otherwise the production app.
   loginUrl: ['localhost', '127.0.0.1'].includes(location.hostname)
     ? 'http://localhost:5173/login?from=landing'
-    : 'https://dev.joryka.com/login?from=landing',
+    : 'https://app.joryka.com/login?from=landing',
   whatsappNumber: '2349022310523',  // Client's official Nigerian WhatsApp number.
   whatsappText: 'Hello Joryka, I would like to know more about the POS for my business.',
-  // Demo form: your local Joryka backend when the page runs on localhost, otherwise the dev API.
-  // For launch, replace the dev API URL with the production API URL.
+  // Demo form: your local Joryka backend when the page runs on localhost, otherwise the production API.
   demoEndpoint: ['localhost', '127.0.0.1'].includes(location.hostname)
     ? 'http://localhost:3001/api/demo-requests'
-    : 'https://dev-api.joryka.com/api/demo-requests',
+    : 'https://api.joryka.com/api/demo-requests',
 };
 
 document.documentElement.classList.add('js');
