@@ -38,7 +38,7 @@
 <!--
 THESIS: Joryka's main features are the page's signature: in the hero six feature tiles orbit a working copy of the real app, and each one opens its feature in it.
 OWN-WORLD: the app's own visual language, copied from the shipped app's screens. White and #F6F5FC paper, navy #11102D sidebar and offline band, brand blue #2E4AFF for actions, green #0AEB95 active marker, one colour per feature tile, pill buttons, 16px cards, 20px windows, Inter.
-STORY: read the promise, try any main feature in the playground, watch every module scroll past, read the seven features, see why offline matters, check launch pricing, ask for a walkthrough.
+STORY: read the promise, try any main feature in the playground, watch every module scroll past, read the seven features, see why offline matters, check pricing, ask for a walkthrough.
 FIRST VIEWPORT: centred two-line headline with the second line in blue, one sentence, two pill CTAs; the playground's tiles and window start inside the first screen.
 FORM: category standard (classic SaaS), the user's restored Figma design; the hero playground is the user's floating tiles made interactive around a faithful app window.
 -->
@@ -146,6 +146,7 @@ FORM: category standard (classic SaaS), the user's restored Figma design; the he
   </div>
 
   <div class="container">
+    <p class="play-label"><svg aria-hidden="true"><use href="#i-info"/></svg>Interactive demo—sample data</p>
     <div class="play" id="play" data-active="pos" data-net="online">
       <svg class="wire" aria-hidden="true"><path/></svg>
       <div class="tiles" role="tablist" aria-label="Try a feature">
@@ -346,37 +347,50 @@ FORM: category standard (classic SaaS), the user's restored Figma design; the he
   </div>
 </section>
 
+<section class="section paper" id="setup" aria-labelledby="setup-h">
+  <div class="container">
+    <div class="center-head" data-reveal>
+      <p class="eyebrow">Setup and training</p>
+      <h2 id="setup-h">We’ll get you <span>set up</span></h2>
+      <p>We’ll guide you through setting up your business, importing your products and training your team.</p>
+    </div>
+    <ol class="steps" data-reveal>
+      <li class="step"><span class="ftile" style="--c:#2E4AFF" aria-hidden="true"><svg><use href="#i-cog"/></svg></span><h3>Setup call</h3><p>We create your account and add your shop, warehouses and staff with you.</p></li>
+      <li class="step"><span class="ftile" style="--c:#AD46FF" aria-hidden="true"><svg><use href="#i-upload"/></svg></span><h3>Your products</h3><p>Send us your product list as a spreadsheet and we’ll import it, or add products yourself.</p></li>
+      <li class="step"><span class="ftile" style="--c:#FE9A00" aria-hidden="true"><svg><use href="#i-users"/></svg></span><h3>Staff training</h3><p>A short session for your team on selling, part-payments, stock and offline use, in person or on a call.</p></li>
+      <li class="step"><span class="ftile" style="--c:#00B8DB" aria-hidden="true"><svg><use href="#i-msg"/></svg></span><h3>Ongoing help</h3><p>Reach us on WhatsApp or by email whenever you have a question.</p></li>
+    </ol>
+  </div>
+</section>
+
 <section class="section" id="pricing" aria-labelledby="pricing-h">
   <div class="container">
     <div class="center-head" data-reveal>
-      <p class="eyebrow">Launch pricing</p>
+      <p class="eyebrow">Pricing</p>
       <h2 id="pricing-h">Simple plans, <span>tailored to you</span></h2>
-      <p>We’re finalising plans for launch. Request a demo and we’ll walk you through what fits your business.</p>
+      <p>Contact us for pricing. Request a demo and we’ll walk you through the plan that fits your business.</p>
     </div>
     <div class="plans" data-reveal>
       <article class="plan">
         <div class="plan-top"><h3 class="plan-name">Starter</h3></div>
         <p class="plan-for">For single-counter shops getting organised.</p>
-        <p class="plan-price"><b aria-hidden="true">₦ —</b><span>Price announced at launch</span></p>
+        <p class="plan-price plan-price-ask"><b>Contact us for pricing</b></p>
         <ul><li><svg><use href="#i-check"/></svg>Point of Sale</li><li><svg><use href="#i-check"/></svg>Inventory</li><li><svg><use href="#i-check"/></svg>Customers &amp; credit</li></ul>
         <a class="btn btn-ink btn-block" href="#contact">Request a Demo</a>
-        <p class="plan-note">Contact us for launch pricing</p>
       </article>
       <article class="plan plan-hi">
         <div class="plan-top"><h3 class="plan-name">Growth</h3><p class="plan-flag">Recommended</p></div>
         <p class="plan-for">For busy stores with a few staff members.</p>
-        <p class="plan-price"><b aria-hidden="true">₦ —</b><span>Price announced at launch</span></p>
+        <p class="plan-price plan-price-ask"><b>Contact us for pricing</b></p>
         <ul><li><svg><use href="#i-check"/></svg>Everything in Starter</li><li><svg><use href="#i-check"/></svg>Multiple staff accounts</li><li><svg><use href="#i-check"/></svg>Reports</li></ul>
         <a class="btn btn-block" href="#contact">Request a Demo</a>
-        <p class="plan-note">Contact us for launch pricing</p>
       </article>
       <article class="plan">
         <div class="plan-top"><h3 class="plan-name">Business</h3></div>
         <p class="plan-for">For wholesalers with more than one warehouse.</p>
-        <p class="plan-price"><b aria-hidden="true">₦ —</b><span>Price announced at launch</span></p>
+        <p class="plan-price plan-price-ask"><b>Contact us for pricing</b></p>
         <ul><li><svg><use href="#i-check"/></svg>Everything in Growth</li><li><svg><use href="#i-check"/></svg>Multiple warehouses</li><li><svg><use href="#i-check"/></svg>Quotations &amp; invoices</li></ul>
         <a class="btn btn-ink btn-block" href="#contact">Request a Demo</a>
-        <p class="plan-note">Contact us for launch pricing</p>
       </article>
     </div>
   </div>
@@ -419,7 +433,7 @@ FORM: category standard (classic SaaS), the user's restored Figma design; the he
 <footer class="footer">
   <div class="container foot">
     <div class="foot-brand"><img src="assets/logo-light.svg" alt="Joryka" width="301" height="64"><p class="foot-tag">Smarter. Faster. Better.</p><p>Offline-first POS, inventory and credit management for retailers and wholesalers in Nigeria and other African markets.</p></div>
-    <nav aria-label="Product"><b>Product</b><a href="#features">Features</a><a href="#offline">How offline works</a><a href="#pricing">Pricing</a></nav>
+    <nav aria-label="Product"><b>Product</b><a href="#features">Features</a><a href="#offline">How offline works</a><a href="#setup">Setup &amp; training</a><a href="#pricing">Pricing</a></nav>
     <nav aria-label="Get in touch"><b>Get in touch</b><a href="#contact">Request a Demo</a><a href="#contact" class="js-whatsapp">Chat on WhatsApp</a><a href="#" class="js-login">Login</a></nav>
     <nav aria-label="Legal" id="privacy"><b>Legal</b><a href="#privacy">Privacy notice</a></nav>
   </div>
