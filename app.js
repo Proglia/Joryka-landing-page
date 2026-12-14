@@ -2,11 +2,11 @@
 
 // Launch blockers (PRD §30): fill these before the page goes public.
 const CONFIG = {
-  // Login: your local Joryka app when the page runs on localhost, otherwise the dev app.
-  // For launch, replace the dev URL with the production app URL.
-  loginUrl: ['localhost', '127.0.0.1'].includes(location.hostname)
-    ? 'http://localhost:5173/login?from=landing'
-    : 'https://dev.joryka.com/login?from=landing',
+  // The Joryka app: your local one when the page runs on localhost, otherwise the dev app.
+  // For launch, replace the dev URL with the production app (https://app.joryka.com).
+  appUrl: ['localhost', '127.0.0.1'].includes(location.hostname)
+    ? 'http://localhost:5173'
+    : 'https://dev.joryka.com',
   whatsappNumber: '2349022310523',  // Client's official Nigerian WhatsApp number.
   whatsappText: 'Hello Joryka, I would like to know more about the POS for my business.',
   // Demo form: your local Joryka backend when the page runs on localhost, otherwise the dev API.
@@ -15,6 +15,7 @@ const CONFIG = {
     ? 'http://localhost:3001/api/demo-requests'
     : 'https://dev-api.joryka.com/api/demo-requests',
 };
+CONFIG.loginUrl = `${CONFIG.appUrl}/login?from=landing`;
 
 document.documentElement.classList.add('js');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -32,6 +33,8 @@ const ico = (id, cls = '') => `<svg${cls ? ` class="${cls}"` : ''} aria-hidden="
 
 /* ---------------------------------------------------------------- links */
 $$('.js-login').forEach((a) => { if (CONFIG.loginUrl) a.href = CONFIG.loginUrl; });
+// Pricing: "Start Free Trial" opens the app's sign-up page with that plan picked.
+$$('.js-signup').forEach((a) => { a.href = `${CONFIG.appUrl}/signup?plan=${encodeURIComponent(a.dataset.plan || 'growth')}`; });
 $$('.js-whatsapp').forEach((a) => {
   if (!CONFIG.whatsappNumber) return;
   a.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(CONFIG.whatsappText)}`;
