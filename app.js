@@ -1582,7 +1582,9 @@ form.addEventListener('submit', async (e) => {
     }
     if (!res.ok) throw new Error(res.status);
     form.reset();
-    setStatus('ok', 'Thank you. Your demo request has been sent.');
+    // The backend emails a confirmation when the visitor gave an email address.
+    const confirmation = String(data.contact || '').includes('@') ? ' We’ve also sent a confirmation to your email.' : '';
+    setStatus('ok', `Thank you. We’ve received your demo request and will contact you to arrange your demo.${confirmation}`);
     notify('ok', 'Thank you. Your demo request has been sent.', { duration: 4000, returnFocus: submit });
     window.dataLayer?.push({ event: 'demo_form_submit_success' });
   } catch {
