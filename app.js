@@ -6,6 +6,10 @@ const CONFIG = {
   loginUrl: ['localhost', '127.0.0.1'].includes(location.hostname)
     ? 'http://localhost:5173/login?from=landing'
     : 'https://app.joryka.com/login?from=landing',
+  // Get Started: the app's sign-up page (business registers itself, free trial).
+  signupUrl: ['localhost', '127.0.0.1'].includes(location.hostname)
+    ? 'http://localhost:5173/signup'
+    : 'https://app.joryka.com/signup',
   whatsappNumber: '2349022310523',  // Client's official Nigerian WhatsApp number.
   whatsappText: 'Hello Joryka, I would like to know more about the POS for my business.',
   // Demo form: your local Joryka backend when the page runs on localhost, otherwise the production API.
@@ -30,6 +34,12 @@ const ico = (id, cls = '') => `<svg${cls ? ` class="${cls}"` : ''} aria-hidden="
 
 /* ---------------------------------------------------------------- links */
 $$('.js-login').forEach((a) => { if (CONFIG.loginUrl) a.href = CONFIG.loginUrl; });
+$$('.js-signup').forEach((a) => {
+  if (!CONFIG.signupUrl) return;
+  const q = new URLSearchParams({ from: 'landing' });
+  if (a.dataset.plan) q.set('plan', a.dataset.plan);
+  a.href = `${CONFIG.signupUrl}?${q}`;
+});
 $$('.js-whatsapp').forEach((a) => {
   if (!CONFIG.whatsappNumber) return;
   a.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(CONFIG.whatsappText)}`;
