@@ -97,6 +97,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .nav a:hover { color: var(--blue); }
 .bar-actions { display: flex; align-items: center; gap: 4px; }
 .bar-actions .btn-sm:not(.btn-ghost) { margin-left: 12px; }
+.bar-actions .bar-demo + .btn-sm { margin-left: 8px; }
 /* small-screen menu: hamburger in the bar, links + WhatsApp + Login in a panel under it */
 .nav-toggle { display: none; place-items: center; width: 44px; height: 44px; margin-right: -10px; padding: 0; border: 0; border-radius: 12px; background: transparent; color: var(--ink); cursor: pointer; }
 .nav-toggle:hover { background: var(--navy-100); }
@@ -122,6 +123,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .tagline + .lead { margin-top: 16px; }
 .lead { max-width: 600px; margin-top: 28px; font-size: 20px; line-height: 1.6; color: var(--muted); text-wrap: pretty; }
 .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.cta-note { margin-top: 14px; font-size: 15px; color: var(--muted); text-align: center; }
 
 
 /* hero playground: six feature tiles orbit a working copy of the Joryka app */
@@ -821,7 +823,6 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .plan-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 28px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
 .plan-price b { font-size: 44px; font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
 .plan-price span { font-size: 14px; color: var(--muted); }
-.plan-price-ask b { font-size: 26px; letter-spacing: -0.02em; line-height: 1.2; }
 .plan ul { display: grid; gap: 14px; margin: 28px 0 40px; }
 .plan li { display: flex; align-items: flex-start; gap: 12px; font-size: 16px; }
 .plan li svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--blue); }
@@ -995,6 +996,8 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
   .brand img { width: 118px; }
   .bar-actions .js-login { padding: 0 10px; }
   .bar-actions .btn-sm:not(.btn-ghost) { margin-left: 4px; }
+  .bar-actions .bar-demo { display: none; }
+  .menu-actions { flex-wrap: wrap; gap: 8px; }
   .hero { padding: 56px 0 48px; }
   .lead { margin-top: 20px; font-size: 17px; }
   .fit { margin-top: 16px; font-size: 17px; }
